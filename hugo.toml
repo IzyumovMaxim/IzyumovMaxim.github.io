@@ -1,0 +1,4 @@
+baseURL = "https://IzyumovMaxim.github.io/"
+locale = 'en-us'
+title = "Maxim Iziumov"
+theme = "hugo-bearblog"
